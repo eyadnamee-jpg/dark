@@ -1,1 +1,7 @@
-pyTelegramBotAPI==4.24.0
+os
+sys
+subprocess
+time
+threading
+telebot
+telebot.types
